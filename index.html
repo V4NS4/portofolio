@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio</title>
+    <script>
+      document.documentElement.classList.add("js");
+
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+
+      const navEntry = performance.getEntriesByType("navigation")[0];
+      if (navEntry && navEntry.type === "reload" && location.hash) {
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+
+      window.addEventListener("load", function () {
+        if (navEntry && navEntry.type === "reload") {
+          window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+        }
+      });
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header class="main-header">
+      <div class="logo-container">
+        <a href="#home" class="site-logo-text">PORTOFOLIO</a>
+      </div>
+
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">HOME</a></li>
+          <li><a href="#about" class="nav-link">ABOUT ME</a></li>
+          <li><a href="#latest-thoughts" class="nav-link">WORKS</a></li>
+          <li><a href="#certificates" class="nav-link">CERTIFICATES</a></li>
+          <li>
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=Ivan.abdillah.14@gmail.com"
+              class="nav-link"
+              >CONTACT</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-icons">
+        <button class="hamburger-menu" aria-label="Toggle Navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero-section" id="home">
+      <div class="hero-photo-container">
+        <img
+          src="images/my-photo.png"
+          alt="Foto Siluet Profesional"
+          class="hero-photo"
+          decoding="async"
+        />
+      </div>
+
+      <div class="hero-content">
+        <p class="greeting">Hai, Saya</p>
+        <h1 class="main-name">
+          Ivan<br />
+          Abdillah S.Kom<br />
+        </h1>
+        <div class="subtitle-info">
+          <span class="dot-info">◼︎ Lulusan Teknik Informatika</span>
+          <span class="dot-info">◼︎ Sumedang, Jawa Barat</span>
+        </div>
+        <div class="cta-buttons">
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=Ivan.abdillah.14@gmail.com"
+            class="btn btn-hire"
+            >HIRE ME NOW</a
+          >
+          <a href="#latest-thoughts" class="btn btn-view">VIEW WORKS</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="logo-section-container">
+      <div class="logo-section marquee">
+        <div class="marquee-group">
+          <div class="logo-item">
+            <i class="fas fa-file-word"></i> Microsoft Office
+          </div>
+          <div class="logo-item">
+            <i class="fas fa-pencil-ruler"></i> Corel Draw
+          </div>
+          <div class="logo-item"><i class="fab fa-figma"></i> Figma</div>
+          <div class="logo-item"><i class="fas fa-paint-brush"></i> Canva</div>
+          <div class="logo-item">
+            <i class="fas fa-video"></i> Adobe Premiere Pro
+          </div>
+          <div class="logo-item"><i class="fas fa-code"></i> Vscode</div>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <div class="logo-item">
+            <i class="fas fa-file-word"></i> Microsoft Office
+          </div>
+          <div class="logo-item">
+            <i class="fas fa-pencil-ruler"></i> Corel Draw
+          </div>
+          <div class="logo-item"><i class="fab fa-figma"></i> Figma</div>
+          <div class="logo-item"><i class="fas fa-paint-brush"></i> Canva</div>
+          <div class="logo-item">
+            <i class="fas fa-video"></i> Adobe Premiere Pro
+          </div>
+          <div class="logo-item"><i class="fas fa-code"></i> Vscode</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-content">
+        <span class="section-tag">◼︎ ABOUT ME</span>
+        <h2 class="about-title">BRIDGING TECH, DATA, AND CREATIVE SOLUTIONS</h2>
+        <div class="social-icons">
+          <a href="https://web.facebook.com/ivan.abdillah.3158"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="https://www.instagram.com/_mnocrom/"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <div class="about-details">
+        <span class="section-tag">◼︎ INTRODUCTION</span>
+        <p class="detail-text">
+          Halo! Saya Ivan, lulusan Teknik Informatika yang terbiasa bekerja di
+          persimpangan antara teknologi, ketelitian data, dan kelancaran
+          operasional. Dari pengalaman magang di Kecamatan Ujungjaya, dukungan
+          teknis lapangan, hingga pengelolaan administrasi dan pencatatan
+          inventaris, saya terbiasa memastikan sistem dan alur kerja tetap rapi
+          mulai dari verifikasi data lapangan, layanan E-KTP keliling,
+          rekapitulasi logbook, sampai troubleshooting perangkat keras. Dengan
+          bekal Microsoft Excel, Google Sheets, dasar sistem ERP, serta
+          kemampuan Web Development dan desain, saya mudah beradaptasi untuk
+          mendukung produktivitas tim di berbagai peran.
+        </p>
+      </div>
+    </section>
+
+    <section class="blog-slider-section" id="latest-thoughts">
+      <div class="section-header">
+        <span class="section-tag">◼︎ LATEST THOUGHTS</span>
+        <h2 class="section-title">RECENT WORKS</h2>
+      </div>
+
+      <p class="project-subtitle">◼︎ WEBSITE</p>
+      <div
+        class="blog-carousel-container web-carousel-container center-carousel"
+      >
+        <div class="web-item">
+          <img
+            src="images/card/card-portofolio.svg"
+            alt="Website Portofolio"
+            class="web-image"
+            decoding="async"
+            loading="lazy"
+            onerror="
+              this.onerror = null;
+              this.src = 'images/bg.png';
+            "
+          />
+          <div class="blog-meta">Hosting, 23-12-2025</div>
+          <h3 class="blog-title">WEBSITE PORTOFOLIO</h3>
+          <a
+            href="https://firmanarifnurochman-git.github.io/portofolio/"
+            target="_blank"
+            class="read-more"
+            >VIEW WEBSITE</a
+          >
+        </div>
+
+        <div class="web-item">
+          <img
+            src="images/card/card-undangan.svg"
+            alt="Website Undangan Digital"
+            class="web-image"
+            decoding="async"
+            loading="lazy"
+            onerror="
+              this.onerror = null;
+              this.src = 'images/bg.png';
+            "
+          />
+          <div class="blog-meta">On Going</div>
+          <h3 class="blog-title">WEBSITE UNDANGAN DIGITAL</h3>
+          <a
+            href="https://mnocrom.github.io/clickmoment/"
+            target="_blank"
+            class="read-more"
+            >VIEW WEBSITE</a
+          >
+        </div>
+
+        <div class="web-item">
+          <img
+            src="images/card/card-modul.svg"
+            alt="Toko Modul Ajar"
+            class="web-image"
+            decoding="async"
+            loading="lazy"
+            onerror="
+              this.onerror = null;
+              this.src = 'images/bg.png';
+            "
+          />
+          <div class="blog-meta">On Going</div>
+          <h3 class="blog-title">MODUL AJAR</h3>
+          <div class="card-links">
+            <a
+              href="https://lynk.id/kachisowud"
+              target="_blank"
+              rel="noopener"
+              class="read-more"
+              >LYNK.ID</a
+            >
+            <a
+              href="https://www.instagram.com/kachisowud"
+              target="_blank"
+              rel="noopener"
+              class="read-more"
+              >INSTAGRAM</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <p class="project-subtitle">◼︎ DESIGN & EXPERIENCE</p>
+      <div class="blog-carousel-container center-carousel">
+        <div class="blog-item">
+          <img
+            src="images/card/card-design.svg"
+            alt="Design Graphic &amp; Content"
+            class="blog-image"
+            decoding="async"
+            loading="lazy"
+          />
+          <div class="blog-meta">Date,</div>
+          <h3 class="blog-title">DESIGN GRAPHIC & CONTENT</h3>
+          <a
+            href="javascript:void(0)"
+            onclick="openProject('design')"
+            class="read-more"
+            >READ MORE</a
+          >
+        </div>
+
+        <div class="blog-item">
+          <img
+            src="images/card/card-ptps.svg"
+            alt="Pemilu"
+            class="blog-image"
+            decoding="async"
+            loading="lazy"
+          />
+          <div class="blog-meta">PEMILU, 2024-2026</div>
+          <h3 class="blog-title">PEMILU</h3>
+          <a
+            href="javascript:void(0)"
+            onclick="openProject('ptps')"
+            class="read-more"
+            >READ MORE</a
+          >
+        </div>
+
+        <div class="blog-item">
+          <img
+            src="images/card/card-kecamatan.svg"
+            alt="Kantor Kecamatan Ujungjaya"
+            class="blog-image"
+            decoding="async"
+            loading="lazy"
+          />
+          <div class="blog-meta">Oktober 2023 - Agustus 2025</div>
+          <h3 class="blog-title">KANTOR KECAMATAN UJUNGJAYA</h3>
+          <a
+            href="javascript:void(0)"
+            onclick="openProject('kecamatan')"
+            class="read-more"
+            >READ MORE</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="certificate-section" id="certificates">
+      <div class="section-header">
+        <span class="section-tag">◼︎ ACHIEVEMENTS</span>
+        <h2 class="section-title">SERTIFIKAT</h2>
+      </div>
+      <div class="certificate-grid" id="certificateGrid"></div>
+    </section>
+
+    <div id="projectModal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        <div class="slider-wrapper">
+          <div class="slider-track" id="sliderTrack"></div>
+          <div class="slider-dots" id="sliderDots"></div>
+        </div>
+        <div class="description-area">
+          <h3 id="modalTitle">Judul</h3>
+          <h5 id="modalDesc">Deskripsi...</h5>
+        </div>
+      </div>
+    </div>
+
+    <section class="footer-cta-section">
+      <h2 class="cta-title">
+        TERIMA <br />
+        <span class="highlight-orange">KASIH</span>
+      </h2>
+
+      <p class="cta-subtitle">
+        Jangan Ragu Untuk Menjangkau Saya <br />
+        Saya Siap Kapan Saja.
+      </p>
+
+      <p class="copyright-text">
+        &copy; 2025 Ivan Abdillah. All rights reserved.
+      </p>
+    </section>
+
+    <script>
+      const hamburger = document.querySelector(".hamburger-menu");
+      const navMenu = document.querySelector(".main-nav");
+      hamburger.addEventListener("click", function () {
+        navMenu.classList.toggle("nav-active");
+      });
+
+      const projects = {
+        design: {
+          title: "Graphic Design & Content",
+          desc: "Desain grafis dan konten visual untuk organisasi serta karya eksploratif pribadi.",
+          images: ["images/onepiece.svg", "images/lpk.png"],
+        },
+        ptps: {
+          title: "PEMILU",
+          desc: "Pengawas TPS pada pemilu: mengawasi pemungutan dan penghitungan suara serta menyusun laporan pengawasan.",
+          images: ["images/pilpres.png", "images/pilkades.png"],
+        },
+        kecamatan: {
+          title: "Kantor Kecamatan Ujungjaya",
+          desc: "Magang di Kecamatan Ujungjaya: administrasi, pengelolaan dokumen, dan dukungan pelayanan masyarakat.",
+          images: ["images/rutilahu.png", "images/e-ktp.png"],
+        },
+      };
+
+      const certificates = [
+        { title: "Sertifikat", image: "images/sertifikat.png" },
+      ];
+
+      let currentIdx = 0;
+
+      function renderCertificates() {
+        document.getElementById("certificateGrid").innerHTML = certificates
+          .map(
+            (c) => `
+                <div class="certificate-card">
+                    <img src="${c.image}" alt="${c.title}" class="certificate-img" decoding="async" loading="lazy">
+                </div>
+            `,
+          )
+          .join("");
+      }
+
+      function openProject(id) {
+        const p = projects[id];
+        document.getElementById("modalTitle").innerText = p.title;
+        document.getElementById("modalDesc").innerText = p.desc;
+
+        const track = document.getElementById("sliderTrack");
+        track.innerHTML = p.images
+          .map((src) => `<div class="slide"><img src="${src}"></div>`)
+          .join("");
+
+        currentIdx = 0;
+        updateSlidePos();
+        document.getElementById("projectModal").style.display = "block";
+        document.body.style.overflow = "hidden";
+      }
+
+      function moveSlide(dir) {
+        const slides = document.querySelectorAll(".slide");
+        if (slides.length === 0) return;
+        currentIdx = (currentIdx + dir + slides.length) % slides.length;
+        updateSlidePos();
+      }
+
+      function updateSlidePos() {
+        const track = document.getElementById("sliderTrack");
+        track.style.transform = `translateX(-${currentIdx * 100}%)`;
+        const total = document.querySelectorAll(".slide").length;
+        document.getElementById("sliderDots").innerHTML =
+          total > 1
+            ? Array.from(
+                { length: total },
+                (_, i) =>
+                  `<span class="${i === currentIdx ? "active" : ""}"></span>`,
+              ).join("")
+            : "";
+        fitModalToImage();
+      }
+
+      function fitModalToImage() {
+        const img = document.querySelectorAll(".slide img")[currentIdx];
+        if (!img) return;
+        const apply = () => {
+          const ratio = img.naturalWidth / img.naturalHeight || 16 / 9;
+          const content = document.querySelector(".modal-content");
+          const wrapper = document.querySelector(".slider-wrapper");
+          const desc = document.querySelector(".description-area");
+          const maxW = Math.min(850, window.innerWidth * 0.95);
+          const maxTotal = window.innerHeight * 0.92;
+          let w = Math.min(maxW, window.innerHeight * 0.6 * ratio);
+
+          for (let i = 0; i < 5; i++) {
+            content.style.width = w + "px";
+            wrapper.style.aspectRatio = ratio;
+            const descH = desc.offsetHeight;
+            if (w / ratio + descH + 4 <= maxTotal) break;
+            w = Math.max(200, (maxTotal - descH - 4) * ratio);
+          }
+        };
+        if (img.complete && img.naturalWidth) apply();
+        else img.addEventListener("load", apply, { once: true });
+      }
+
+      window.addEventListener("resize", function () {
+        if (document.getElementById("projectModal").style.display === "block")
+          fitModalToImage();
+      });
+
+      function closeModal() {
+        document.getElementById("projectModal").style.display = "none";
+        document.body.style.overflow = "auto";
+      }
+
+      window.onclick = function (event) {
+        if (event.target == document.getElementById("projectModal"))
+          closeModal();
+      };
+
+      const sliderWrapper = document.querySelector(".slider-wrapper");
+      let startX = null;
+
+      sliderWrapper.addEventListener("pointerdown", (e) => {
+        startX = e.clientX;
+      });
+
+      sliderWrapper.addEventListener("pointerup", (e) => {
+        if (startX === null) return;
+        const diff = e.clientX - startX;
+        startX = null;
+        if (Math.abs(diff) > 50) moveSlide(diff < 0 ? 1 : -1);
+      });
+
+      sliderWrapper.addEventListener("pointercancel", () => {
+        startX = null;
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (document.getElementById("projectModal").style.display !== "block")
+          return;
+        if (e.key === "ArrowRight") moveSlide(1);
+        if (e.key === "ArrowLeft") moveSlide(-1);
+        if (e.key === "Escape") closeModal();
+      });
+
+      renderCertificates();
+
+      (function () {
+        const targets = [
+          [".hero-photo-container", "reveal-left", 0],
+          [".hero-content", "reveal-right", 0.15],
+          [".about-content", "reveal-left", 0],
+          [".about-details", "reveal-right", 0.15],
+          [".section-header", "", 0],
+          [".project-subtitle", "", 0],
+          [".web-item", "", "stagger"],
+          [".blog-item", "", "stagger"],
+          [".certificate-card", "", 0],
+          [".cta-title", "", 0],
+          [".cta-subtitle", "", 0.15],
+          [".copyright-text", "", 0.3],
+        ];
+
+        const items = [];
+        targets.forEach(([selector, direction, delay]) => {
+          document.querySelectorAll(selector).forEach((el) => {
+            el.classList.add("reveal");
+            if (direction) el.classList.add(direction);
+            const d =
+              delay === "stagger"
+                ? Math.min(
+                    Array.from(el.parentElement.children).indexOf(el),
+                    3,
+                  ) * 0.12
+                : delay;
+            el.style.setProperty("--delay", d + "s");
+            items.push(el);
+          });
+        });
+
+        if (!("IntersectionObserver" in window)) {
+          items.forEach((el) => el.classList.add("show"));
+          return;
+        }
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.15, rootMargin: "0px 0px -40px 0px" },
+        );
+
+        items.forEach((el) => observer.observe(el));
+      })();
+    </script>
+  </body>
+</html>
